@@ -1,0 +1,3 @@
+# Known-bad SHA-256 hashes, one per line: <hash> <name>
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f EICAR-Test-File
+4d9d6973526214160f2489f96cfc225ad05e5acf8acbcf4ac2957280b914c0bd Test-Dropper-Sample

@@ -1,0 +1,3 @@
+# Keep sample files byte-for-byte so their hashes match bad_hashes.txt on Windows
+file_scanner/samples/* -text
+data/* -text

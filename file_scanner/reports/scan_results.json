@@ -1,0 +1,57 @@
+[
+  {
+    "file": "EICAR test string (in memory)",
+    "size_bytes": 68,
+    "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+    "md5": "44d88612fea8a8f36de82e1278abb02f",
+    "strings_found": 1,
+    "urls": [],
+    "ips": [],
+    "findings": [
+      "Hash matches known-bad list: EICAR-Test-File"
+    ],
+    "score": 10,
+    "verdict": "MALICIOUS"
+  },
+  {
+    "file": "samples\\clean_sample.txt",
+    "size_bytes": 91,
+    "sha256": "402622d2f9bda966c825e5def1ffa0476979126054ccfc79d24a9d5c073bc0b3",
+    "md5": "6da3cfde3f65a0fd6b091c8e7b876fdc",
+    "strings_found": 5,
+    "urls": [],
+    "ips": [],
+    "findings": [],
+    "score": 0,
+    "verdict": "CLEAN"
+  },
+  {
+    "file": "samples\\suspicious_sample.txt",
+    "size_bytes": 606,
+    "sha256": "4d9d6973526214160f2489f96cfc225ad05e5acf8acbcf4ac2957280b914c0bd",
+    "md5": "3b7df5ae50ac7376432e854a80ff008f",
+    "strings_found": 9,
+    "urls": [
+      "http://198.51.100.23/stage2.bin",
+      "http://update-check.example.com/payload.exe"
+    ],
+    "ips": [
+      "198.51.100.23",
+      "203.0.113.45"
+    ],
+    "findings": [
+      "Hash matches known-bad list: Test-Dropper-Sample",
+      "PowerShell use (T1059.001)",
+      "Encoded PowerShell command (T1027)",
+      "Bypasses PowerShell script policy",
+      "Runs a shell command (T1059.003)",
+      "Creates a scheduled task for persistence (T1053.005)",
+      "Registry Run key persistence (T1547.001)",
+      "Uses certutil to download files (T1105)",
+      "Deletes backups, common in ransomware (T1490)",
+      "Reference to an executable"
+    ],
+    "score": 38,
+    "verdict": "MALICIOUS"
+  }
+]

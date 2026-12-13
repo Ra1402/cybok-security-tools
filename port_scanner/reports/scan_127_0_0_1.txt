@@ -1,0 +1,9 @@
+Target: 127.0.0.1
+Ports: 1-1024
+
+PORT      STATE   SERVICE        BANNER
+80/tcp    open    http           
+135/tcp   open    msrpc          
+445/tcp   open    microsoft-ds   
+
+3 open ports found in 5.69 seconds

